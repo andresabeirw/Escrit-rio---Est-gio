@@ -1,0 +1,6 @@
+{
+  "name": "Pauta",
+  "description": "Assistente pessoal e jurídico integrado ao Google Sheets, Google Drive, Gmail e Google Calendar, com controle de solicitações de movimentação por data, notificações no celular e resumo matinal para WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
